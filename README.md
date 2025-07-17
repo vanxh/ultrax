@@ -95,3 +95,15 @@ In the Trade Page, User can see the trading view graph of each Tokens you select
         - Sell / Buy Listed Token (ETH, USDT, BTC, BNB)
 5. UltraX Faucet
 6. UltraX Doc
+
+## Local Mock Backend
+
+To run a simple backend for local development:
+
+```
+cd backend
+npm install
+npm start
+```
+
+The backend will be available at http://localhost:3001 and will provide mock data for the frontend.
