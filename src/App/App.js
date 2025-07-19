@@ -656,7 +656,9 @@ function App() {
       <Web3ReactProvider getLibrary={getLibrary}>
         <SEO>
           <I18nProvider i18n={i18n}>
-            <FullApp />
+            <Router>
+              <FullApp />
+            </Router>
           </I18nProvider>
         </SEO>
       </Web3ReactProvider>

@@ -1,6 +1,5 @@
 import React from "react";
 import { createRoot } from "react-dom/client";
-import { BrowserRouter as Router } from "react-router-dom";
 import App from "./App/App";
 import reportWebVitals from "./reportWebVitals";
 
@@ -27,9 +26,7 @@ root.render(
     <WagmiProvider config={config}>
       <QueryClientProvider client={queryClient}>
         <RainbowKitProvider>
-          <Router>
-            <App />
-          </Router>
+          <App />
         </RainbowKitProvider>
       </QueryClientProvider>
     </WagmiProvider>
